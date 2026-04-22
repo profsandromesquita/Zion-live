@@ -1,0 +1,8 @@
+{
+  "name": "ZION",
+  "description": "ZION - Multi-modal real-time conversation hub featuring Live Voice/Video, Chat, and AI Image Generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
